@@ -377,8 +377,8 @@ input, textarea, select { font: inherit; }
   transition: opacity .18s var(--ease), transform .18s var(--ease), visibility .18s var(--ease);
   z-index: 120;
 }
-.menu ul { list-style: none; margin: 0; padding: 0; }
-.menu li { margin: 0; }
+.menu ul { list-style: none; margin: 0; padding: 0; display: block; }
+.menu li { margin: 0; display: block; }
 .menu a {
   display: block;
   padding: .55rem .7rem;
@@ -474,17 +474,12 @@ input, textarea, select { font: inherit; }
     transition: transform .24s var(--ease), opacity .2s var(--ease);
     max-height: calc(100vh - var(--header-h));
     overflow-y: auto;
-  }
-  .nav__links, .nav__links *, .nav__links *::before, .nav__links *::after {
-    color: #16201a !important;
-  }
-  .nav__links svg {
-    stroke: #16201a !important;
-    fill: none !important;
+    z-index: 150;
   }
   .nav__links.is-open { transform: translateY(0); opacity: 1; pointer-events: auto; }
   .nav__links a { padding: .85rem 1rem; font-size: 1.05rem; color: #16201a !important; }
   .nav__links button { color: #16201a !important; }
+  .nav__links svg { stroke: #16201a !important; }
   .nav__actions .btn--nav-cta { display: none; }
 
   /* Sub-menus collapse inline inside the mobile panel */
@@ -494,7 +489,7 @@ input, textarea, select { font: inherit; }
     position: static;
     min-width: 0;
     display: none;
-    padding: 0 0 .4rem .8rem;
+    padding: 0.5rem 0.8rem;
     border: 0;
     box-shadow: none;
     opacity: 1;
@@ -502,17 +497,21 @@ input, textarea, select { font: inherit; }
     transform: none;
     background: #ffffff !important;
     color: #16201a !important;
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    overflow: visible;
   }
-  .menu--wide { min-width: 0; grid-template-columns: 1fr; padding: 0 0 .4rem .8rem; }
-  .has-menu.is-open > .menu { display: block !important; }
+  .menu--wide { min-width: 0; grid-template-columns: 1fr; padding: 0.5rem 0.8rem; }
+  .has-menu.is-open > .menu { display: block !important; visibility: visible !important; opacity: 1 !important; }
   .menu__head { display: none; }
   .menu__foot { grid-column: auto; margin-top: 0; padding-top: 0; border-top: 0; }
-  .menu a { padding: .72rem .9rem; font-size: 1rem; color: #16201a !important; display: block !important; }
+  .menu a { padding: 0.72rem 0.9rem; font-size: 1rem; color: #16201a !important; display: block !important; }
   .menu a:hover { background: var(--leaf-100); color: #16201a !important; }
-  .menu__foot a { padding: .6rem .9rem; color: #16201a !important; display: block !important; }
+  .menu__foot a { padding: 0.6rem 0.9rem; color: #16201a !important; display: block !important; }
   .menu ul { color: #16201a !important; display: block !important; list-style: none; margin: 0; padding: 0; }
   .menu li { color: #16201a !important; display: block !important; margin: 0; }
-  .menu__col { display: block !important; }
+  .menu__col { display: block !important; width: 100%; }
   .menu p { display: block !important; }
 }
 
