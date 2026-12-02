@@ -32,10 +32,64 @@
       <nav aria-label="Primary">
         <ul class="nav__links" id="primary-nav">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="programs.html">Programs</a></li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-about">
+              About
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu" id="menu-about">
+              <ul>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="about.html#story">Our story</a></li>
+                <li><a href="about.html#mission">Mission &amp; vision</a></li>
+                <li><a href="about.html#values">Our values</a></li>
+                <li><a href="about.html#governance">How we're organised</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-programs">
+              Programs
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu menu--wide" id="menu-programs">
+              <div class="menu__col">
+                <p class="menu__head">Our programs</p>
+                <ul>
+                  <li><a href="programs.html#regenerative">Regenerative farming</a></li>
+                  <li><a href="programs.html#training">Farmer training</a></li>
+                  <li><a href="programs.html#resilience">Climate resilience</a></li>
+                </ul>
+              </div>
+              <div class="menu__col">
+                <p class="menu__head">More areas</p>
+                <ul>
+                  <li><a href="programs.html#markets">Market access</a></li>
+                  <li><a href="programs.html#inclusion">Youth &amp; women</a></li>
+                  <li><a href="programs.html#stewardship">Water &amp; land stewardship</a></li>
+                </ul>
+              </div>
+              <div class="menu__foot">
+                <a href="programs.html">View all programs
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </li>
           <li><a href="impact.html" aria-current="page">Impact</a></li>
-          <li><a href="get-involved.html">Get Involved</a></li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-involved">
+              Get Involved
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu" id="menu-involved">
+              <ul>
+                <li><a href="get-involved.html">Overview</a></li>
+                <li><a href="get-involved.html#ways">Ways to help</a></li>
+                <li><a href="get-involved.html#volunteer">Volunteer</a></li>
+              </ul>
+            </div>
+          </li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -234,6 +288,10 @@
       </div>
     </div>
   </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
 
   <script src="assets/js/main.js" defer></script>
 </body>

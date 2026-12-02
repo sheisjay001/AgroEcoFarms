@@ -43,10 +43,64 @@
       <nav aria-label="Primary">
         <ul class="nav__links" id="primary-nav">
           <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="programs.html">Programs</a></li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-about">
+              About
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu" id="menu-about">
+              <ul>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="about.html#story">Our story</a></li>
+                <li><a href="about.html#mission">Mission &amp; vision</a></li>
+                <li><a href="about.html#values">Our values</a></li>
+                <li><a href="about.html#governance">How we're organised</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-programs">
+              Programs
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu menu--wide" id="menu-programs">
+              <div class="menu__col">
+                <p class="menu__head">Our programs</p>
+                <ul>
+                  <li><a href="programs.html#regenerative">Regenerative farming</a></li>
+                  <li><a href="programs.html#training">Farmer training</a></li>
+                  <li><a href="programs.html#resilience">Climate resilience</a></li>
+                </ul>
+              </div>
+              <div class="menu__col">
+                <p class="menu__head">More areas</p>
+                <ul>
+                  <li><a href="programs.html#markets">Market access</a></li>
+                  <li><a href="programs.html#inclusion">Youth &amp; women</a></li>
+                  <li><a href="programs.html#stewardship">Water &amp; land stewardship</a></li>
+                </ul>
+              </div>
+              <div class="menu__foot">
+                <a href="programs.html">View all programs
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </li>
           <li><a href="impact.html">Impact</a></li>
-          <li><a href="get-involved.html">Get Involved</a></li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-involved">
+              Get Involved
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu" id="menu-involved">
+              <ul>
+                <li><a href="get-involved.html">Overview</a></li>
+                <li><a href="get-involved.html#ways">Ways to help</a></li>
+                <li><a href="get-involved.html#volunteer">Volunteer</a></li>
+              </ul>
+            </div>
+          </li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -88,11 +142,37 @@
         </div>
 
         <div class="hero__media">
-          <figure class="hero__figure">
-            <img
-              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Smallholder%20farmer%20tending%20rows%20of%20leafy%20green%20crops%20on%20a%20sustainable%20agroecosystem%20farm%20at%20golden%20hour,%20documentary%20photography,%20warm%20natural%20light&image_size=portrait_4_3"
-              alt="A smallholder farmer tending rows of leafy green crops at golden hour on a sustainable farm.">
-          </figure>
+          <div class="hero__slider slider" data-slider data-autoplay="5500" role="group" aria-roledescription="carousel" aria-label="Farm scenes">
+            <div class="slider__viewport" data-slider-viewport>
+              <div class="slider__track">
+                <figure class="slide" data-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
+                  <img
+                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Smallholder%20farmer%20tending%20rows%20of%20leafy%20green%20crops%20on%20a%20sustainable%20agroecosystem%20farm%20at%20golden%20hour,%20documentary%20photography,%20warm%20natural%20light&image_size=portrait_4_3"
+                    alt="A smallholder farmer tending rows of leafy green crops at golden hour on a sustainable farm.">
+                  <figcaption class="slide__chip">Regenerative farming</figcaption>
+                </figure>
+                <figure class="slide" data-slide role="group" aria-roledescription="slide" aria-label="2 of 3">
+                  <img
+                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Close%20up%20of%20hands%20holding%20rich%20dark%20soil%20with%20a%20young%20green%20seedling,%20soft%20natural%20light,%20macro%20photography&image_size=portrait_4_3"
+                    alt="Hands holding rich, dark soil with a young green seedling.">
+                  <figcaption class="slide__chip">Healthy soil</figcaption>
+                </figure>
+                <figure class="slide" data-slide role="group" aria-roledescription="slide" aria-label="3 of 3">
+                  <img
+                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Group%20of%20farmers%20and%20young%20people%20working%20together%20in%20a%20thriving%20vegetable%20field,%20community%20agriculture,%20warm%20daylight,%20documentary%20photography&image_size=portrait_4_3"
+                    alt="Farmers and young people working together in a thriving vegetable field.">
+                  <figcaption class="slide__chip">Community-led</figcaption>
+                </figure>
+              </div>
+            </div>
+            <button class="slider__arrow slider__arrow--prev" type="button" data-slider-prev aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="slider__arrow slider__arrow--next" type="button" data-slider-next aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="slider__dots" data-slider-dots></div>
+          </div>
           <div class="hero__badge">
             <span class="icon-badge">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22c5-3 8-7 8-12a8 8 0 0 0-16 0c0 5 3 9 8 12Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 22V9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 13c0-3-2-4.5-5-5 .4 3 2 4.5 5 5Zm0-2c0-2.6 1.7-4 4.4-4.3-.3 2.6-1.8 4-4.4 4.3Z" fill="currentColor"/></svg>
@@ -285,15 +365,35 @@
       </div>
     </section>
 
-    <!-- ===================== QUOTE ===================== -->
+    <!-- ===================== QUOTE CAROUSEL ===================== -->
     <section class="section section--cream">
       <div class="container">
-        <div class="quote reveal">
-          <blockquote>
-            The best farming advice has always come from farmers. Our role is to add
-            science, remove barriers and let that knowledge travel.
-          </blockquote>
-          <cite>AgroEcoFarms Foundation</cite>
+        <div class="quote quote--slider reveal slider" data-slider data-autoplay="7000" role="group" aria-roledescription="carousel" aria-label="In our words">
+          <div class="slider__viewport" data-slider-viewport>
+            <div class="slider__track">
+              <blockquote class="slide quote__slide" data-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
+                <p>The best farming advice has always come from farmers. Our role is to add science, remove barriers and let that knowledge travel.</p>
+                <cite>AgroEcoFarms Foundation</cite>
+              </blockquote>
+              <blockquote class="slide quote__slide" data-slide role="group" aria-roledescription="slide" aria-label="2 of 3">
+                <p>By combining regenerative practices with practical training and fair market access, we strengthen the farms that feed families, towns and regions, and keep land productive for the next generation.</p>
+                <cite>AgroEcoFarms Foundation</cite>
+              </blockquote>
+              <blockquote class="slide quote__slide" data-slide role="group" aria-roledescription="slide" aria-label="3 of 3">
+                <p>We don't arrive with a fixed blueprint. We listen first, then co-design solutions with farmers and local organisations, so that what we build together outlives any single project.</p>
+                <cite>AgroEcoFarms Foundation</cite>
+              </blockquote>
+            </div>
+          </div>
+          <div class="quote__controls">
+            <button class="slider__arrow slider__arrow--prev" type="button" data-slider-prev aria-label="Previous quote">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="slider__arrow slider__arrow--next" type="button" data-slider-next aria-label="Next quote">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="slider__dots" data-slider-dots></div>
+          </div>
         </div>
       </div>
     </section>
@@ -374,6 +474,10 @@
       </div>
     </div>
   </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
 
   <script src="assets/js/main.js" defer></script>
 </body>
