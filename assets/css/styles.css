@@ -480,7 +480,7 @@ input, textarea, select { font: inherit; }
   .nav__actions .btn--nav-cta { display: none; }
 
   /* Sub-menus collapse inline inside the mobile panel */
-  .nav__parent { width: 100%; justify-content: space-between; padding: .85rem 1rem; font-size: 1.05rem; border-radius: var(--r-md); color: var(--text); }
+  .nav__parent { width: 100%; justify-content: space-between; padding: .85rem 1rem; font-size: 1.05rem; border-radius: var(--r-md); color: var(--text) !important; }
   .menu {
     position: static;
     min-width: 0;
@@ -496,8 +496,8 @@ input, textarea, select { font: inherit; }
   .has-menu.is-open > .menu { display: block; }
   .menu__head { display: none; }
   .menu__foot { grid-column: auto; margin-top: 0; padding-top: 0; border-top: 0; }
-  .menu a { padding: .72rem .9rem; font-size: 1rem; color: var(--text); }
-  .menu__foot a { padding: .6rem .9rem; }
+  .menu a { padding: .72rem .9rem; font-size: 1rem; color: var(--text) !important; }
+  .menu__foot a { padding: .6rem .9rem; color: var(--text) !important; }
 }
 
 /* --------------------------------------------------------------------------
