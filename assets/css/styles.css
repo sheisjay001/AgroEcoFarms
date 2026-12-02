@@ -290,6 +290,9 @@ input, textarea, select { font: inherit; }
   min-height: var(--header-h);
   transition: min-height .2s var(--ease);
 }
+.nav > .brand,
+.nav > .nav__actions { flex: none; }
+.nav > nav { min-width: 0; flex: 1 1 auto; display: flex; justify-content: center; }
 
 .brand {
   display: inline-flex;
@@ -321,8 +324,9 @@ input, textarea, select { font: inherit; }
   list-style: none;
   margin: 0;
   padding: 0;
+  min-width: 0;
 }
-.nav__links li { margin: 0; }
+.nav__links li { margin: 0; min-width: 0; }
 .nav__links a {
   display: block;
   padding: .55rem .85rem;
@@ -330,6 +334,7 @@ input, textarea, select { font: inherit; }
   font-weight: 500;
   font-size: .95rem;
   color: var(--ink-soft);
+  white-space: nowrap;
   transition: background .18s var(--ease), color .18s var(--ease);
 }
 .nav__links a:hover { background: rgba(28, 74, 43, .07); color: var(--green-800); }
@@ -348,6 +353,7 @@ input, textarea, select { font: inherit; }
   font-weight: 500;
   font-size: .95rem;
   color: var(--ink-soft);
+  white-space: nowrap;
   transition: background .18s var(--ease), color .18s var(--ease);
 }
 .nav__parent:hover { background: rgba(28, 74, 43, .07); color: var(--green-800); }
@@ -419,7 +425,7 @@ input, textarea, select { font: inherit; }
 .menu__foot a:hover svg { transform: translateX(3px); }
 
 .has-menu.is-open > .menu { opacity: 1; visibility: visible; transform: none; }
-@media (hover: hover) and (min-width: 961px) {
+@media (hover: hover) and (min-width: 1081px) {
   .has-menu:hover > .menu { opacity: 1; visibility: visible; transform: none; }
 }
 
@@ -450,7 +456,7 @@ input, textarea, select { font: inherit; }
 .nav__toggle[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
 .nav__toggle[aria-expanded="true"] span::after { transform: translateY(-4px) rotate(-45deg); }
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .nav__toggle { display: inline-flex; }
   .nav__links {
     position: fixed;
