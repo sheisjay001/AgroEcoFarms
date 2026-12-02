@@ -15,6 +15,18 @@
       toggle.setAttribute("aria-expanded", String(!open));
       links.classList.toggle("is-open", !open);
       document.body.style.overflow = !open ? "hidden" : "";
+      // Force dark text on mobile menu
+      if (!open) {
+        links.style.color = "#16201a";
+        var allElements = links.querySelectorAll("*");
+        allElements.forEach(function(el) {
+          el.style.color = "#16201a";
+        });
+        var svgs = links.querySelectorAll("svg");
+        svgs.forEach(function(svg) {
+          svg.style.stroke = "#16201a";
+        });
+      }
     });
 
     // Close the menu when a link is followed
