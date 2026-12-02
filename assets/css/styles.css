@@ -849,6 +849,54 @@ input, textarea, select { font: inherit; }
 .form__success.is-visible { display: block; }
 
 /* --------------------------------------------------------------------------
+   15. Newsletter
+   -------------------------------------------------------------------------- */
+.newsletter {
+  display: grid;
+  gap: 1.5rem;
+  background: linear-gradient(135deg, var(--green-700), var(--green-600));
+  padding: clamp(2rem, 5vw, 3rem);
+  border-radius: var(--r-xl);
+  color: #fff;
+}
+@media (min-width: 640px) {
+  .newsletter {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+}
+.newsletter__content h2 { margin-bottom: .5rem; }
+.newsletter__content p { color: #e8f5e9; max-width: 40ch; }
+.newsletter__form {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+.newsletter__form input {
+  flex: 1;
+  min-width: 200px;
+  padding: .85rem 1rem;
+  border: none;
+  border-radius: var(--r-md);
+  font-size: .95rem;
+}
+.newsletter__form input:focus {
+  outline: 2px solid var(--green-300);
+  outline-offset: 2px;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --------------------------------------------------------------------------
    15. Info tiles / contact
    -------------------------------------------------------------------------- */
 .info-tile {
