@@ -485,21 +485,21 @@ input, textarea, select { font: inherit; }
   .nav__parent { width: 100%; justify-content: space-between; padding: .85rem 1rem; font-size: 1.05rem; border-radius: var(--r-md); color: var(--ink); }
   .nav__parent:hover { background: rgba(28, 74, 43, .07); }
   .menu {
-    position: static;
+    position: static !important;
     min-width: 0;
     display: none;
     padding: 0.5rem 0.8rem;
     border: 0;
     box-shadow: none;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
     background: #ffffff;
     color: var(--ink);
     width: 100%;
   }
   .menu--wide { min-width: 0; grid-template-columns: 1fr; padding: 0.5rem 0.8rem; }
-  .has-menu.is-open > .menu { display: block; }
+  .has-menu.is-open > .menu { display: block !important; }
   .menu__head { display: none; }
   .menu__foot { grid-column: auto; margin-top: 0; padding-top: 0; border-top: 0; }
   .menu a { padding: 0.72rem 0.9rem; font-size: 1rem; color: var(--ink); display: block; }
