@@ -852,37 +852,72 @@ input, textarea, select { font: inherit; }
    15. Newsletter
    -------------------------------------------------------------------------- */
 .newsletter {
-  display: grid;
-  gap: 1.5rem;
-  background: linear-gradient(135deg, var(--green-700), var(--green-600));
-  padding: clamp(2rem, 5vw, 3rem);
+  margin: 3rem 0;
+}
+.newsletter__inner {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid var(--line);
   border-radius: var(--r-xl);
-  color: #fff;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  box-shadow: var(--sh-md);
 }
-@media (min-width: 640px) {
-  .newsletter {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-  }
+.newsletter__content {
+  text-align: center;
+  margin-bottom: 2rem;
 }
-.newsletter__content h2 { margin-bottom: .5rem; }
-.newsletter__content p { color: #e8f5e9; max-width: 40ch; }
+.newsletter__content h3 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--green-900);
+  margin-bottom: .75rem;
+}
+.newsletter__content p {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 50ch;
+  margin: 0 auto;
+}
 .newsletter__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.newsletter__input-group {
   display: flex;
   gap: .75rem;
   flex-wrap: wrap;
 }
-.newsletter__form input {
+.newsletter__input-group input {
   flex: 1;
   min-width: 200px;
-  padding: .85rem 1rem;
-  border: none;
+  padding: .9rem 1.1rem;
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-md);
-  font-size: .95rem;
+  font-size: 1rem;
+  font-family: inherit;
+  background: var(--paper);
+  color: var(--text);
+  transition: border-color .18s var(--ease), box-shadow .18s var(--ease);
 }
-.newsletter__form input:focus {
-  outline: 2px solid var(--green-300);
-  outline-offset: 2px;
+.newsletter__input-group input:hover {
+  border-color: var(--green-500);
+}
+.newsletter__input-group input:focus {
+  outline: none;
+  border-color: var(--green-600);
+  box-shadow: 0 0 0 3px rgba(53, 122, 70, .12);
+}
+.newsletter__input-group input::placeholder {
+  color: var(--muted);
+}
+.newsletter__disclaimer {
+  font-size: .85rem;
+  color: var(--muted);
+  text-align: center;
+  margin: 0;
+  line-height: 1.5;
 }
 .visually-hidden {
   position: absolute;
