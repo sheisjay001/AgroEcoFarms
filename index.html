@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -17,6 +17,33 @@
   <meta property="og:title" content="AgroEcoFarms Foundation">
   <meta property="og:description" content="Regenerative, community-led agriculture: training farmers, restoring soil and building resilient food systems.">
   <meta property="og:type" content="website">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "AgroEcoFarms Foundation",
+    "description": "Advancing regenerative, community-led agriculture for resilient farms and food systems.",
+    "url": "https://agroecofarms.org",
+    "logo": "https://agroecofarms.org/assets/img/favicon.svg",
+    "sameAs": [],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "general",
+      "email": "contact@agroecofarms.org"
+    },
+    "foundingDate": "2020",
+    "area": {
+      "@type": "Thing",
+      "name": "Regenerative Agriculture"
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -53,8 +80,9 @@
                 <li><a href="about.html">About us</a></li>
                 <li><a href="about.html#story">Our story</a></li>
                 <li><a href="about.html#mission">Mission &amp; vision</a></li>
-                <li><a href="about.html#values">Our values</a></li>
-                <li><a href="about.html#governance">How we're organised</a></li>
+                <li><a href="team.html">Our team</a></li>
+                <li><a href="transparency.html">Transparency</a></li>
+                <li><a href="partners.html">Partners</a></li>
               </ul>
             </div>
           </li>
@@ -98,6 +126,18 @@
                 <li><a href="get-involved.html">Overview</a></li>
                 <li><a href="get-involved.html#ways">Ways to help</a></li>
                 <li><a href="get-involved.html#volunteer">Volunteer</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav__item has-menu">
+            <button class="nav__parent" type="button" aria-expanded="false" aria-controls="menu-resources">
+              Resources
+              <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="menu" id="menu-resources">
+              <ul>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="resources.html">Resource library</a></li>
               </ul>
             </div>
           </li>
@@ -147,19 +187,19 @@
               <div class="slider__track">
                 <figure class="slide" data-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
                   <img
-                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Smallholder%20farmer%20tending%20rows%20of%20leafy%20green%20crops%20on%20a%20sustainable%20agroecosystem%20farm%20at%20golden%20hour,%20documentary%20photography,%20warm%20natural%20light&image_size=portrait_4_3"
+                    src="assets/img/hero-farmer.jpg"
                     alt="A smallholder farmer tending rows of leafy green crops at golden hour on a sustainable farm.">
                   <figcaption class="slide__chip">Regenerative farming</figcaption>
                 </figure>
                 <figure class="slide" data-slide role="group" aria-roledescription="slide" aria-label="2 of 3">
                   <img
-                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Close%20up%20of%20hands%20holding%20rich%20dark%20soil%20with%20a%20young%20green%20seedling,%20soft%20natural%20light,%20macro%20photography&image_size=portrait_4_3"
+                    src="assets/img/hero-soil.jpg"
                     alt="Hands holding rich, dark soil with a young green seedling.">
                   <figcaption class="slide__chip">Healthy soil</figcaption>
                 </figure>
                 <figure class="slide" data-slide role="group" aria-roledescription="slide" aria-label="3 of 3">
                   <img
-                    src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Group%20of%20farmers%20and%20young%20people%20working%20together%20in%20a%20thriving%20vegetable%20field,%20community%20agriculture,%20warm%20daylight,%20documentary%20photography&image_size=portrait_4_3"
+                    src="assets/img/hero-community.jpg"
                     alt="Farmers and young people working together in a thriving vegetable field.">
                   <figcaption class="slide__chip">Community-led</figcaption>
                 </figure>
@@ -287,7 +327,7 @@
         <div class="split__media reveal reveal--d2">
           <figure class="split__figure">
             <img
-              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Close%20up%20of%20hands%20holding%20rich%20dark%20soil%20with%20a%20young%20green%20seedling,%20soft%20natural%20light,%20macro%20photography&image_size=portrait_4_3"
+              src="/assets/img/hero-soil.jpg"
               alt="Hands holding rich, dark soil with a young green seedling.">
           </figure>
           <div class="split__panel">
@@ -331,7 +371,7 @@
         <div class="split__media reveal">
           <figure class="split__figure split__figure--tall">
             <img
-              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=Group%20of%20farmers%20and%20young%20people%20working%20together%20in%20a%20thriving%20vegetable%20field,%20community%20agriculture,%20warm%20daylight,%20documentary%20photography&image_size=portrait_4_3"
+              src="/assets/img/hero-community.jpg"
               alt="Farmers and young people working together in a thriving vegetable field.">
           </figure>
         </div>
