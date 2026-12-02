@@ -15,18 +15,6 @@
       toggle.setAttribute("aria-expanded", String(!open));
       links.classList.toggle("is-open", !open);
       document.body.style.overflow = !open ? "hidden" : "";
-      // Force dark text on mobile menu
-      if (!open) {
-        links.style.color = "#16201a";
-        var allElements = links.querySelectorAll("*");
-        allElements.forEach(function(el) {
-          el.style.color = "#16201a";
-        });
-        var svgs = links.querySelectorAll("svg");
-        svgs.forEach(function(svg) {
-          svg.style.stroke = "#16201a";
-        });
-      }
     });
 
     // Close the menu when a link is followed
@@ -58,8 +46,6 @@
       item.classList.remove("is-open");
       var trigger = item.querySelector(".nav__parent");
       if (trigger) trigger.setAttribute("aria-expanded", "false");
-      var menu = item.querySelector(".menu");
-      if (menu) menu.style.display = "none";
     });
   };
 
@@ -67,55 +53,10 @@
     var trigger = item.querySelector(".nav__parent");
     if (!trigger) return;
     trigger.addEventListener("click", function (e) {
-      e.preventDefault();
-      e.stopPropagation();
       var open = item.classList.contains("is-open");
       closeMenus(item);
       item.classList.toggle("is-open", !open);
       trigger.setAttribute("aria-expanded", String(!open));
-      // Force display of menu on mobile
-      var menu = item.querySelector(".menu");
-      if (menu) {
-        if (!open) {
-          menu.style.display = "block";
-          menu.style.visibility = "visible";
-          menu.style.opacity = "1";
-          menu.style.position = "static";
-          menu.style.width = "100%";
-          menu.style.height = "auto";
-          menu.style.minHeight = "auto";
-          menu.style.overflow = "visible";
-          var menuLinks = menu.querySelectorAll("a");
-          menuLinks.forEach(function(link) {
-            link.style.display = "block";
-            link.style.color = "#16201a";
-            link.style.visibility = "visible";
-            link.style.opacity = "1";
-          });
-          var menuLists = menu.querySelectorAll("ul");
-          menuLists.forEach(function(ul) {
-            ul.style.display = "block";
-            ul.style.visibility = "visible";
-            ul.style.opacity = "1";
-          });
-          var menuItems = menu.querySelectorAll("li");
-          menuItems.forEach(function(li) {
-            li.style.display = "block";
-            li.style.color = "#16201a";
-            li.style.visibility = "visible";
-            li.style.opacity = "1";
-          });
-          var menuCols = menu.querySelectorAll(".menu__col");
-          menuCols.forEach(function(col) {
-            col.style.display = "block";
-            col.style.width = "100%";
-            col.style.visibility = "visible";
-            col.style.opacity = "1";
-          });
-        } else {
-          menu.style.display = "none";
-        }
-      }
     });
   });
 
