@@ -465,7 +465,7 @@ input, textarea, select { font: inherit; }
     align-items: stretch;
     gap: .2rem;
     padding: 1rem var(--gutter) 1.6rem;
-    background: var(--paper);
+    background: #ffffff !important;
     border-bottom: 1px solid var(--line);
     box-shadow: var(--sh-md);
     transform: translateY(-12px);
@@ -475,12 +475,19 @@ input, textarea, select { font: inherit; }
     max-height: calc(100vh - var(--header-h));
     overflow-y: auto;
   }
+  .nav__links, .nav__links *, .nav__links *::before, .nav__links *::after {
+    color: #16201a !important;
+  }
+  .nav__links svg {
+    stroke: #16201a !important;
+  }
   .nav__links.is-open { transform: translateY(0); opacity: 1; pointer-events: auto; }
-  .nav__links a { padding: .85rem 1rem; font-size: 1.05rem; color: var(--text); }
+  .nav__links a { padding: .85rem 1rem; font-size: 1.05rem; }
   .nav__actions .btn--nav-cta { display: none; }
 
   /* Sub-menus collapse inline inside the mobile panel */
-  .nav__parent { width: 100%; justify-content: space-between; padding: .85rem 1rem; font-size: 1.05rem; border-radius: var(--r-md); color: var(--text) !important; }
+  .nav__parent { width: 100%; justify-content: space-between; padding: .85rem 1rem; font-size: 1.05rem; border-radius: var(--r-md); }
+  .nav__parent:hover { background: rgba(28, 74, 43, .07); }
   .menu {
     position: static;
     min-width: 0;
@@ -491,13 +498,15 @@ input, textarea, select { font: inherit; }
     opacity: 1;
     visibility: visible;
     transform: none;
+    background: #ffffff !important;
   }
   .menu--wide { min-width: 0; grid-template-columns: 1fr; padding: 0 0 .4rem .8rem; }
   .has-menu.is-open > .menu { display: block; }
   .menu__head { display: none; }
   .menu__foot { grid-column: auto; margin-top: 0; padding-top: 0; border-top: 0; }
-  .menu a { padding: .72rem .9rem; font-size: 1rem; color: var(--text) !important; }
-  .menu__foot a { padding: .6rem .9rem; color: var(--text) !important; }
+  .menu a { padding: .72rem .9rem; font-size: 1rem; }
+  .menu a:hover { background: var(--leaf-100); }
+  .menu__foot a { padding: .6rem .9rem; }
 }
 
 /* --------------------------------------------------------------------------
