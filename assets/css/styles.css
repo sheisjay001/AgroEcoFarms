@@ -504,14 +504,16 @@ input, textarea, select { font: inherit; }
     color: #16201a !important;
   }
   .menu--wide { min-width: 0; grid-template-columns: 1fr; padding: 0 0 .4rem .8rem; }
-  .has-menu.is-open > .menu { display: block; }
+  .has-menu.is-open > .menu { display: block !important; }
   .menu__head { display: none; }
   .menu__foot { grid-column: auto; margin-top: 0; padding-top: 0; border-top: 0; }
-  .menu a { padding: .72rem .9rem; font-size: 1rem; color: #16201a !important; }
+  .menu a { padding: .72rem .9rem; font-size: 1rem; color: #16201a !important; display: block !important; }
   .menu a:hover { background: var(--leaf-100); color: #16201a !important; }
-  .menu__foot a { padding: .6rem .9rem; color: #16201a !important; }
-  .menu ul { color: #16201a !important; }
-  .menu li { color: #16201a !important; }
+  .menu__foot a { padding: .6rem .9rem; color: #16201a !important; display: block !important; }
+  .menu ul { color: #16201a !important; display: block !important; list-style: none; margin: 0; padding: 0; }
+  .menu li { color: #16201a !important; display: block !important; margin: 0; }
+  .menu__col { display: block !important; }
+  .menu p { display: block !important; }
 }
 
 /* --------------------------------------------------------------------------

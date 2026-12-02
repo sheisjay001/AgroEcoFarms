@@ -69,6 +69,27 @@
       closeMenus(item);
       item.classList.toggle("is-open", !open);
       trigger.setAttribute("aria-expanded", String(!open));
+      // Force display of menu on mobile
+      var menu = item.querySelector(".menu");
+      if (menu && !open) {
+        menu.style.display = "block";
+        var menuLinks = menu.querySelectorAll("a");
+        menuLinks.forEach(function(link) {
+          link.style.display = "block";
+          link.style.color = "#16201a";
+        });
+        var menuLists = menu.querySelectorAll("ul");
+        menuLists.forEach(function(ul) {
+          ul.style.display = "block";
+        });
+        var menuItems = menu.querySelectorAll("li");
+        menuItems.forEach(function(li) {
+          li.style.display = "block";
+          li.style.color = "#16201a";
+        });
+      } else if (menu) {
+        menu.style.display = "none";
+      }
     });
   });
 
