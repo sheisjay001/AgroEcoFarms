@@ -364,7 +364,8 @@ input, textarea, select { font: inherit; }
 .menu {
   position: absolute;
   top: calc(100% + 10px);
-  left: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
   min-width: 240px;
   padding: .55rem;
   background: var(--paper);
@@ -373,7 +374,6 @@ input, textarea, select { font: inherit; }
   box-shadow: var(--sh-lg);
   opacity: 0;
   visibility: hidden;
-  transform: translateY(-8px);
   transition: opacity .18s var(--ease), transform .18s var(--ease), visibility .18s var(--ease);
   z-index: 120;
 }
@@ -424,9 +424,9 @@ input, textarea, select { font: inherit; }
 .menu__foot svg { width: 16px; height: 16px; transition: transform .2s var(--ease); }
 .menu__foot a:hover svg { transform: translateX(3px); }
 
-.has-menu.is-open > .menu { opacity: 1; visibility: visible; transform: none; }
+.has-menu.is-open > .menu { opacity: 1; visibility: visible; transform: translateX(-50%); }
 @media (hover: hover) and (min-width: 1081px) {
-  .has-menu:hover > .menu { opacity: 1; visibility: visible; transform: none; }
+  .has-menu:hover > .menu { opacity: 1; visibility: visible; transform: translateX(-50%); }
 }
 
 .nav__actions { display: flex; align-items: center; gap: .75rem; }
