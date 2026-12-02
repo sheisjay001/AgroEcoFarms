@@ -46,6 +46,8 @@
       item.classList.remove("is-open");
       var trigger = item.querySelector(".nav__parent");
       if (trigger) trigger.setAttribute("aria-expanded", "false");
+      var menu = item.querySelector(".menu");
+      if (menu) menu.style.display = "none";
     });
   };
 
@@ -57,6 +59,27 @@
       closeMenus(item);
       item.classList.toggle("is-open", !open);
       trigger.setAttribute("aria-expanded", String(!open));
+      // Force menu display on mobile via inline styles
+      var menu = item.querySelector(".menu");
+      if (menu) {
+        if (!open) {
+          menu.style.display = "block";
+          menu.style.position = "static";
+          menu.style.opacity = "1";
+          menu.style.visibility = "visible";
+          menu.style.transform = "none";
+          menu.style.width = "100%";
+          // Ensure all child elements are visible
+          var allChildren = menu.querySelectorAll("*");
+          allChildren.forEach(function(child) {
+            child.style.display = "";
+            child.style.visibility = "visible";
+            child.style.opacity = "1";
+          });
+        } else {
+          menu.style.display = "none";
+        }
+      }
     });
   });
 
