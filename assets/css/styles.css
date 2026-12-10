@@ -651,6 +651,7 @@ input, textarea, select { font: inherit; }
   align-items: center;
 }
 .split--reverse .split__media { order: 2; }
+.split--start { align-items: start; }
 @media (max-width: 860px) {
   .split { grid-template-columns: 1fr; }
   .split--reverse .split__media { order: 0; }
